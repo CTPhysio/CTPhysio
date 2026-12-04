@@ -89,6 +89,19 @@ const Booking: React.FC = () => {
         </div>
       </section>
 
+      <section className="bg-gray-50 py-8" aria-labelledby="appointment-prices-heading">
+        <div className="max-w-5xl mx-auto px-4">
+          <h2 id="appointment-prices-heading" className="text-xl font-semibold text-navy-700 mb-4">Private appointment prices</h2>
+          <ul className="space-y-2 text-gray-700">
+            <li>Initial Assessment with Kate or Jessamyn (60 minutes): £80</li>
+            <li>Initial Assessment with Chris (60 minutes): £110</li>
+            <li>Follow Up with any of our physiotherapists (45 minutes): £60</li>
+            <li>Five Follow Up Package: £275</li>
+            <li>Ten Follow Up Package: £500</li>
+          </ul>
+        </div>
+      </section>
+
       {/* Success / Error messages */}
       {submitStatus !== 'idle' && (
         <div className="fixed top-4 right-4 z-50 max-w-md">

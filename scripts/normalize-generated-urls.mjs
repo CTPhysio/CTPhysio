@@ -24,6 +24,16 @@ async function visit(dir) {
     if (!entry.isFile() || !file.endsWith('.html')) continue;
     let html = await readFile(file, 'utf8');
     const before = html;
+    // Some prerenderers copy only the opening Vite script tag. Close external
+    // entry scripts explicitly so the browser cannot consume following CSS as JS.
+    html = html.replace(/(<script\b[^>]*\bsrc="\/assets\/[^"\s]+"[^>]*>)(?!\s*<\/script>)/g, '$1</script>');
+    // Keep application styles in the head, including the Services snapshot.
+    const styles = html.match(/<link\b[^>]*href="\/assets\/[^"\s]+\.css"[^>]*>/g) || [];
+    for (const style of styles) html = html.replace(style, '');
+    html = html.replace('</head>', [...new Set(styles)].join('\n') + '\n</head>');
+    if (/<script\b[^>]*src="\/assets\/[^"\s]+"[^>]*>\s*(?!<\/script>)(?:<link|<\/body)/.test(html)) {
+      throw new Error('Unclosed application script in ' + file);
+    }
     // Update absolute canonical and social URLs, without touching asset URLs.
     for (const path of redirected) {
       html = html.replaceAll(domain + path + '"', domain + path + '/"');
