@@ -207,6 +207,7 @@ const Team: React.FC = () => {
               </div>
               <div className="p-5 sm:p-8 flex flex-col flex-1">
                 <h3 className="text-xl sm:text-2xl font-bold text-slate-800 mb-1">Chris Tiley</h3>
+                <p className="text-slate-600 text-sm mb-3">Private initial assessment (60 minutes): £110</p>
                 <p className="text-sky-500 font-semibold text-xs uppercase tracking-wider mb-3">Founder & Physiotherapist</p>
                 <p className="text-slate-600 leading-relaxed mb-3 text-sm">
                   Chris is a chartered physiotherapist with over 15 years of experience across the NHS, rehabilitation services, private practice, and elite sport, including work with Para Snowsport GB. He has also written a practical <Link to="/advice/ski-fitness-exercises/" className="text-sky-700 underline">guide to preparing your body for a skiing holiday</Link>.
@@ -258,6 +259,7 @@ const Team: React.FC = () => {
               </div>
               <div className="p-5 sm:p-8 flex flex-col flex-1">
                 <h3 className="text-xl sm:text-2xl font-bold text-slate-800 mb-1">Kate Evans</h3>
+                <p className="text-slate-600 text-sm mb-3">Private initial assessment (60 minutes): £80</p>
                 <p className="text-sky-500 font-semibold text-xs uppercase tracking-wider mb-3">Physiotherapist</p>
                 <p className="text-slate-600 leading-relaxed mb-3 text-sm">
                   Kate is a chartered physiotherapist and former semi-professional footballer with experience across the NHS, private sports injury clinics, and pitch-side care with Wolverhampton Wanderers.
@@ -306,6 +308,7 @@ const Team: React.FC = () => {
               </div>
               <div className="p-5 sm:p-8 flex flex-col flex-1">
                 <h3 className="text-xl sm:text-2xl font-bold text-slate-800 mb-1">Jessamyn Radford</h3>
+                <p className="text-slate-600 text-sm mb-3">Private initial assessment (60 minutes): £80</p>
                 <p className="text-sky-500 font-semibold text-xs uppercase tracking-wider mb-3">Chartered Physiotherapist</p>
                 <p className="text-slate-600 leading-relaxed mb-3 text-sm">
                   Jessamyn is a Chartered Physiotherapist with experience working in NHS musculoskeletal outpatient services. She has experience treating a wide range of musculoskeletal conditions, supporting patients of all ages, from young people returning to sport through to older adults working towards greater independence and an active lifestyle.

@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     question: "What are your fees?",
-    answer: "Free Discovery Visit — Free\nInitial Assessment (60 mins) — £80\nFollow-Up Session (45 mins) — £60\n5 Session Pack — £275\n10 Session Pack — £500\n\nWe accept card, cash, or bank transfer.\n\nAXA patients will need an authorisation code before booking. We don't currently work directly with BUPA."
+    answer: "Free Discovery Visit — Free\nInitial Assessment with Kate or Jessamyn (60 minutes) — £80\nInitial Assessment with Chris (60 minutes) — £110\nFollow Up with any of our physiotherapists (45 minutes) — £60\nFive Follow Up Package — £275\nTen Follow Up Package — £500\n\nWe accept card, cash, or bank transfer.\n\nAXA patients will need an authorisation code before booking. We don't currently work directly with BUPA."
   },
   {
     question: "What happens at my first appointment?",

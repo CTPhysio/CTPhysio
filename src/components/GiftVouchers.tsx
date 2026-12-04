@@ -47,7 +47,8 @@ const GiftVouchers: React.FC = () => {
       <section className="py-12 md:py-16">
         <div className="container mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl md:text-3xl font-bold text-navy-700 mb-3">Choose a gift voucher</h2>
-          <p className="text-gray-600 mb-7 max-w-3xl">Choose from a £25 contribution, a £60 follow-up appointment, an £80 initial assessment, or your own gift amount. All vouchers have a monetary value and can be used towards eligible clinic services.</p>
+          <p className="text-gray-600 mb-7 max-w-3xl">Choose from a £25 contribution, a £60 follow-up appointment, an £80 initial assessment voucher, or your own gift amount. All vouchers have a monetary value and can be used towards eligible clinic services.</p>
+          <p className="text-gray-600 mb-7 max-w-3xl">An £80 voucher covers an initial assessment with Kate or Jessamyn, or can be used towards an initial assessment with Chris (£110), with the remaining £30 balance payable.</p>
           <div className="rounded-2xl border border-gray-200 shadow-sm p-3 sm:p-6 bg-white">
             <div className="vaocher-form-container" data-site-id="a32537ac-fee5-4f82-9f59-baacaaebd004" data-platform="other" data-embed-mode="full" />
             <noscript><p className="text-gray-700">JavaScript is needed for the embedded checkout. <a className="text-sky-700 underline" href={CHECKOUT_URL}>Purchase a gift voucher here</a>.</p></noscript>

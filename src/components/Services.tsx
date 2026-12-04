@@ -17,10 +17,11 @@ const Services: React.FC<{ prerender?: boolean }> = ({ prerender = false }) => {
       buttonText: "Call the Clinic",
       pricing: [
         { name: "Free Discovery Visit", price: "£0" },
-        { name: "Initial Assessment (60 mins)", price: "£80" },
-        { name: "Follow-Up Appointment (45 mins)", price: "£60" },
-        { name: "Block of 5 Follow-Ups", price: "£275" },
-        { name: "Block of 10 Follow-Ups", price: "£500" }
+        { name: "Initial Assessment with Kate or Jessamyn (60 minutes)", price: "£80" },
+        { name: "Initial Assessment with Chris (60 minutes)", price: "£110" },
+        { name: "Follow Up with any of our physiotherapists (45 minutes)", price: "£60" },
+        { name: "Five Follow Up Package", price: "£275" },
+        { name: "Ten Follow Up Package", price: "£500" }
       ]
     },
     {
@@ -32,10 +33,11 @@ const Services: React.FC<{ prerender?: boolean }> = ({ prerender = false }) => {
       buttonText: "Call the Clinic",
       pricing: [
         { name: "Free Discovery Visit", price: "£0" },
-        { name: "Initial Assessment (60 mins)", price: "£80" },
-        { name: "Follow-Up Session (45 mins)", price: "£60" },
-        { name: "Block of 5 Sessions", price: "£275" },
-        { name: "Block of 10 Sessions", price: "£500" }
+        { name: "Initial Assessment with Kate or Jessamyn (60 minutes)", price: "£80" },
+        { name: "Initial Assessment with Chris (60 minutes)", price: "£110" },
+        { name: "Follow Up with any of our physiotherapists (45 minutes)", price: "£60" },
+        { name: "Five Follow Up Package", price: "£275" },
+        { name: "Ten Follow Up Package", price: "£500" }
       ]
     },
     {
@@ -129,9 +131,9 @@ const Services: React.FC<{ prerender?: boolean }> = ({ prerender = false }) => {
                     
                     <div className="space-y-3 mb-6">
                       {service.pricing.map((price, i) => (
-                        <div key={i} className="flex justify-between items-center">
+                        <div key={i} className="flex justify-between items-start gap-4">
                           <span className="text-gray-700">{price.name}</span>
-                          <span className="font-semibold text-navy-700">{price.price}</span>
+                          <span className="font-semibold text-navy-700 whitespace-nowrap">{price.price}</span>
                         </div>
                       ))}
                     </div>
@@ -250,7 +252,7 @@ const Services: React.FC<{ prerender?: boolean }> = ({ prerender = false }) => {
             <div><h3 className="text-xl font-semibold text-navy-700 mb-2">Do I need to be sporty or fit to attend?</h3><p className="text-gray-700">Not at all. We help people with a wide range of activity levels, from those returning to sport to those who want to feel stronger and more confident in everyday life.</p></div>
             <div><h3 className="text-xl font-semibold text-navy-700 mb-2">What happens at my first physiotherapy appointment?</h3><p className="text-gray-700">Your initial appointment lasts 60 minutes. We will talk through your symptoms and goals, assess what is relevant and discuss a plan for moving forward.</p></div>
             <div><h3 className="text-xl font-semibold text-navy-700 mb-2">Do you offer strength training for older adults?</h3><p className="text-gray-700">Yes. Our <Link to="/over-60s-strength-classes" className="text-sky-700 underline">Over 60s Strength Classes</Link> are designed to help people build strength, balance and confidence. We offer a free discovery visit to discuss whether a class is suitable.</p></div>
-            <div><h3 className="text-xl font-semibold text-navy-700 mb-2">How much does physiotherapy cost?</h3><p className="text-gray-700">An initial 60-minute assessment costs £80 and a 45-minute follow-up costs £60. Packages of five follow-ups (£275) and ten follow-ups (£500) are also available.</p></div>
+            <div><h3 className="text-xl font-semibold text-navy-700 mb-2">How much does physiotherapy cost?</h3><p className="text-gray-700">An initial assessment lasts 60 minutes and costs £80 with Kate or Jessamyn, or £110 with Chris. A 45-minute follow-up with any of our physiotherapists costs £60. Packages of five follow-ups (£275) and ten follow-ups (£500) are also available.</p></div>
             <div><h3 className="text-xl font-semibold text-navy-700 mb-2">Where is the clinic?</h3><p className="text-gray-700">Chris Tiley Physiotherapy is based in Harborne, Birmingham. <Link to="/contact" className="text-sky-700 underline">Find our location and contact details</Link> before your visit.</p></div>
           </div>
         </div>
