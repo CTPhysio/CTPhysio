@@ -7,7 +7,7 @@ const BOOKING_URL = 'https://chris-tiley-physiotherapy.uk1.cliniko.com/bookings'
 const classSchedule = [
   { day: 'Monday', time: '2:30pm', status: 'full' },
   { day: 'Tuesday', time: '11:00am', status: 'full' },
-  { day: 'Tuesday', time: '2:30pm', status: 'available', places: 1 },
+  { day: 'Tuesday', time: '2:30pm', status: 'full' },
   { day: 'Thursday', time: '11:00am', status: 'available', places: 5 },
   { day: 'Thursday', time: '1:30pm', status: 'full' },
   { day: 'Thursday', time: '2:30pm', status: 'available', places: 1 },
