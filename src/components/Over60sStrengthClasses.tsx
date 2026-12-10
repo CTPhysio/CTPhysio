@@ -8,6 +8,7 @@ const classSchedule = [
   { day: 'Monday', time: '2:30pm', status: 'full' },
   { day: 'Tuesday', time: '11:00am', status: 'full' },
   { day: 'Tuesday', time: '2:30pm', status: 'available', places: 1 },
+  { day: 'Thursday', time: '11:00am', status: 'available', places: 5 },
   { day: 'Thursday', time: '1:30pm', status: 'full' },
   { day: 'Thursday', time: '2:30pm', status: 'available', places: 1 },
 ];
@@ -525,7 +526,7 @@ const Over60sStrengthClasses: React.FC = () => {
               New Monday 2:30pm Over 60s Strength Class
             </h2>
             <p className="text-gray-600 leading-relaxed mb-4">
-              Our new Monday class started on 23 November 2026 and is currently full.
+              New Thursday 11am class starting 7 January 2027, led by Kate Evans, one of our physiotherapists. Five places available.
             </p>
             <p className="text-gray-600 leading-relaxed mb-6">
               Before joining, book a free Discovery Visit with Chris or one of the team so we can get to know you, discuss your goals and check that the class is suitable. Places are confirmed through the clinic.
