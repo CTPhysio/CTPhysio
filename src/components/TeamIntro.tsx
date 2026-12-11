@@ -18,7 +18,7 @@ const clinicians: Clinician[] = [
     image600: '/optimized/Chris_Headshot_No_Background-600.webp',
     fallback: '/Chris_Headshot_No_Background.png',
     alt: 'Chris Tiley, Physiotherapist',
-    description: 'Particular interest in strength, rehabilitation and helping people stay active as they get older.',
+    description: 'Particular interest in strength, rehabilitation and helping people stay active as they get older. Supports recovery, confidence and independence through strength-focused rehabilitation.',
     maxHeight: '100%',
   },
   {
@@ -27,7 +27,7 @@ const clinicians: Clinician[] = [
     image600: '/optimized/Kate_Headshot_No_Background-600.webp',
     fallback: '/optimized/Kate_Headshot_No_Background-600.webp',
     alt: 'Kate Evans, Physiotherapist',
-    description: "Particular interest in sports injuries and women's football.",
+    description: "Particular interest in sports injuries and women's football. Combines NHS and sports rehabilitation experience to help people return confidently to everyday activities.",
     maxHeight: '100%',
   },
   {
