@@ -20,7 +20,7 @@ const faqs = [
   },
   {
     question: "What happens at the free discovery visit?",
-    answer: "It's a relaxed 15–20 minute conversation.\n\nWe'll listen to what's been going on, ask a few questions, and give you an honest view on whether and how we can help.\n\nThere's no examination or treatment at this stage, and no obligation to book further appointments."
+    answer: "A free 20-minute visit to meet a physiotherapist, discuss your concerns and goals, and decide whether physiotherapy or a strength class is suitable.\n\nIt isn’t a full assessment or treatment session, and there’s no obligation to book."
   },
   {
     question: "What are your fees?",
