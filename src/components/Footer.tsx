@@ -24,14 +24,11 @@ const Footer: React.FC = () => {
               </div>
             </div>
 
-            {/* Opening hours */}
+            {/* Reception and appointment availability */}
             <div>
-              <h3 className="text-base md:text-xl font-bold mb-3">Opening Hours</h3>
-              <ul className="space-y-2">
-                <li className="flex flex-wrap items-baseline gap-x-3 text-sm"><span>Monday - Friday</span><span className="text-gray-300">8am - 6pm</span></li>
-                <li className="flex flex-wrap items-baseline gap-x-3 text-sm"><span>Saturday</span><span className="text-gray-300">8am - 1pm</span></li>
-                <li className="flex flex-wrap items-baseline gap-x-3 text-sm"><span>Sunday</span><span className="text-gray-300">Closed</span></li>
-              </ul>
+              <h3 className="text-base md:text-xl font-bold mb-3">Telephone reception</h3>
+              <p className="text-sm text-gray-300">Monday–Friday: 8am–6pm</p>
+              <p className="text-sm text-gray-300 mt-3">Physiotherapy appointments available during the day, evenings and Saturdays, by appointment.</p>
             </div>
 
             {/* Service links */}
