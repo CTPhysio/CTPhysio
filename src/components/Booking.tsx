@@ -165,9 +165,10 @@ const Booking: React.FC = () => {
 
                 <div className="grid grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-sm font-medium text-gray-700 mb-1">First Name *</label>
+                    <label htmlFor="booking-firstName" className="block text-sm font-medium text-gray-700 mb-1">First Name *</label>
                     <input
                       type="text"
+                      id="booking-firstName"
                       name="firstName"
                       value={formData.firstName}
                       onChange={handleChange}
@@ -177,9 +178,10 @@ const Booking: React.FC = () => {
                     />
                   </div>
                   <div>
-                    <label className="block text-sm font-medium text-gray-700 mb-1">Last Name *</label>
+                    <label htmlFor="booking-lastName" className="block text-sm font-medium text-gray-700 mb-1">Last Name *</label>
                     <input
                       type="text"
+                      id="booking-lastName"
                       name="lastName"
                       value={formData.lastName}
                       onChange={handleChange}
@@ -191,9 +193,10 @@ const Booking: React.FC = () => {
                 </div>
 
                 <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">Email *</label>
+                  <label htmlFor="booking-email" className="block text-sm font-medium text-gray-700 mb-1">Email *</label>
                   <input
                     type="email"
+                    id="booking-email"
                     name="email"
                     value={formData.email}
                     onChange={handleChange}
@@ -204,9 +207,10 @@ const Booking: React.FC = () => {
                 </div>
 
                 <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">Phone *</label>
+                  <label htmlFor="booking-phone" className="block text-sm font-medium text-gray-700 mb-1">Phone *</label>
                   <input
                     type="tel"
+                    id="booking-phone"
                     name="phone"
                     value={formData.phone}
                     onChange={handleChange}
@@ -217,8 +221,9 @@ const Booking: React.FC = () => {
                 </div>
 
                 <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">How can we help? *</label>
+                  <label htmlFor="booking-message" className="block text-sm font-medium text-gray-700 mb-1">How can we help? *</label>
                   <textarea
+                    id="booking-message"
                     name="message"
                     value={formData.message}
                     onChange={handleChange}
@@ -229,9 +234,10 @@ const Booking: React.FC = () => {
                 </div>
 
                 <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">How did you hear about us? *</label>
+                  <label htmlFor="booking-referralSource" className="block text-sm font-medium text-gray-700 mb-1">How did you hear about us? *</label>
                   <input
                     type="text"
+                    id="booking-referralSource"
                     name="referralSource"
                     value={formData.referralSource}
                     onChange={handleChange}
