@@ -335,21 +335,26 @@ const Contact: React.FC = () => {
                 </div>
 
                 <div>
-                  <h3 className="text-xl font-bold text-navy-700 mb-4">Opening Hours</h3>
-                  <div className="space-y-2">
-                    <div className="flex justify-between">
-                      <span>Monday - Friday</span>
-                      <span>8am - 6pm</span>
-                    </div>
-                    <div className="flex justify-between">
-                      <span>Saturday</span>
-                      <span>8am - 1pm</span>
-                    </div>
-                    <div className="flex justify-between">
-                      <span>Sunday</span>
-                      <span>Closed</span>
-                    </div>
-                  </div>
+                  <h3 className="text-xl font-bold text-navy-700 mb-4">Telephone reception</h3>
+                  <p>Monday–Friday: 8am–6pm</p>
+                  <h3 className="text-xl font-bold text-navy-700 mt-6 mb-4">Physiotherapy appointments — by appointment only</h3>
+                  <dl className="space-y-2">
+                    {[
+                      ['Monday', '9am–9pm'],
+                      ['Tuesday', '9am–7pm'],
+                      ['Wednesday', 'No clinic physiotherapy appointments'],
+                      ['Thursday', '9am–5:30pm'],
+                      ['Friday', '9am–6pm'],
+                      ['Saturday', '8am–1pm'],
+                      ['Sunday', 'No clinic physiotherapy appointments'],
+                    ].map(([day, hours]) => (
+                      <div key={day} className="flex justify-between gap-4">
+                        <dt>{day}</dt>
+                        <dd className="text-right">{hours}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                  <p className="mt-4 text-sm">Appointment availability varies. Check online booking or contact reception for available appointments.</p>
                 </div>
               </div>
             </div>
