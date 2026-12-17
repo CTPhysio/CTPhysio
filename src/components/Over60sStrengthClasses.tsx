@@ -45,7 +45,7 @@ const capabilityCards = [
 
 const realLifeExamples = [
   { title: 'Get up from the floor', body: 'Build the strength and confidence to get down and back up again.' },
-  { title: 'Walk with friends', body: "Improve your strength and fitness so you can keep up without feeling like you're holding everyone back." },
+  { title: 'Walk with friends', body: "Build the strength and fitness to enjoy walking with friends more confidently." },
   { title: 'Keep working in the garden', body: 'Build the strength and physical capacity for the jobs and projects you enjoy.' },
   { title: 'Carry things with confidence', body: 'Develop the strength needed to lift and carry things like shopping bags and everyday objects with confidence.' },
   { title: 'Keep travelling', body: "Maintain the strength, fitness and confidence to stay active when you're away from home." },
@@ -293,15 +293,6 @@ const Over60sStrengthClasses: React.FC = () => {
           <p className="text-gray-600 leading-relaxed mb-4">
             Most of our members wouldn't describe themselves as fitness people. Some had never done strength training before joining us. Others knew they should be doing more but didn't feel comfortable going to a gym on their own.
           </p>
-          <p className="text-gray-600 leading-relaxed mb-4">
-            You don't need to work out what exercises to do, what weight to use or how many sets and repetitions to complete. Your programme is planned for you, and we keep track of your exercises so you know what you're working on when you come back.
-          </p>
-          <p className="text-gray-600 leading-relaxed mb-4">
-            And because you have a set time each week, a small group of people who know you'll be there and a physiotherapist waiting for you, you're less reliant on motivation to keep exercising.
-          </p>
-          <p className="text-gray-600 leading-relaxed font-medium text-navy-700">
-            You don't have to do it on your own.
-          </p>
         </div>
       </section>
 
@@ -402,7 +393,7 @@ const Over60sStrengthClasses: React.FC = () => {
             Getting stronger can change how you feel about what your body is capable of.
           </p>
           <p className="text-gray-600 leading-relaxed mb-4">
-            You might find yourself getting down onto the floor without worrying about whether you'll get back up. Carrying things becomes easier. You can walk further with friends without feeling like you're holding everyone back. You might even find yourself taking on a gardening project or activity that you'd previously decided was no longer possible.
+            You might find everyday tasks becoming easier, feel more confident walking with friends or return to a gardening project you thought was beyond you.
           </p>
           <p className="text-gray-600 leading-relaxed mb-4">
             These changes can build confidence, not just physical strength. The aim is to help you feel more capable in everyday life, not just stronger in the gym.
@@ -415,16 +406,13 @@ const Over60sStrengthClasses: React.FC = () => {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl">
           <SectionHeading>Sometimes the hardest part is turning up</SectionHeading>
           <p className="text-gray-600 leading-relaxed mb-4">
-            Most of our members wouldn't say that exercise is their favourite way to spend an hour. There are always some exercises they enjoy more than others, and getting yourself out of the house isn't always easy.
+            Getting yourself to a class isn’t always easy. A regular time each week, familiar faces and someone there to guide you can make it easier to keep going.
           </p>
           <p className="text-gray-600 leading-relaxed mb-4">
-            But they also tell us they always feel better for coming.
-          </p>
-          <p className="text-gray-600 leading-relaxed mb-4">
-            Having a set time each week, a small group of people who know you'll be there and a physiotherapist waiting for you makes it much easier to stay consistent. You don't have to rely on motivation or work out what to do when you arrive. You just turn up, and we'll take care of the rest.
+            We plan and guide the sessions, so you can focus on taking part and progressing. You’ll work at your own level, with encouragement to try a little more when you’re ready.
           </p>
           <p className="text-gray-600 leading-relaxed font-medium text-navy-700">
-            You don't have to do it on your own.
+            You don’t have to do it on your own.
           </p>
         </div>
       </section>

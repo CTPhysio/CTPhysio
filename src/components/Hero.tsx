@@ -50,7 +50,7 @@ const Hero: React.FC = () => {
               className="text-base sm:text-lg text-white mb-6 leading-relaxed"
               style={{ textShadow: '0 2px 8px rgba(0,0,0,0.35)' }}
             >
-              Whether you're dealing with pain, recovering from an injury or trying to get back to an activity you enjoy, our physiotherapy team can help you move with confidence and build lasting strength.
+              Whether you’re managing pain, recovering from injury or finding everyday activities harder, we’re here to help. Our team combines physiotherapy with progressive strength training to help you move confidently, build lasting strength and keep doing the things you love.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3 mb-6">
