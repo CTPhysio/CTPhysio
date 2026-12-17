@@ -337,7 +337,7 @@ const Contact: React.FC = () => {
                 <div>
                   <h3 className="text-xl font-bold text-navy-700 mb-4">Telephone reception</h3>
                   <p>Monday–Friday: 8am–6pm</p>
-                  <h3 className="text-xl font-bold text-navy-700 mt-6 mb-4">Physiotherapy appointments — by appointment only</h3>
+                  <h3 className="text-xl font-bold text-navy-700 mt-6 mb-4">Physiotherapy appointments (by appointment only)</h3>
                   <dl className="space-y-2">
                     {[
                       ['Monday', '9am–9pm'],
