@@ -207,9 +207,9 @@ const Services: React.FC<{ prerender?: boolean }> = ({ prerender = false }) => {
       <section className="py-16 bg-white">
         <div className="container mx-auto px-4 max-w-4xl">
           <h2 className="text-3xl md:text-4xl font-bold text-navy-700 mb-6">More than just getting out of pain</h2>
-          <p className="text-lg text-gray-700 mb-4">Physiotherapy is not only about relieving symptoms. It is about helping you get back to the things you enjoy and building the confidence and physical capacity to keep doing them.</p>
-          <p className="text-lg text-gray-700 mb-4">At Chris Tiley Physiotherapy, we combine assessment, advice, exercise and progressive strength training to help you make meaningful progress.</p>
-          <p className="text-lg text-gray-700">We will not push you into something you are not ready for, but we will help you gradually become capable of doing more.</p>
+          <p className="text-lg text-gray-700 mb-4">Physiotherapy is about helping you manage symptoms, understand your body and build the confidence and physical capacity to keep doing the things you enjoy.</p>
+          <p className="text-lg text-gray-700 mb-4">We start by listening to what matters to you. Together, we agree a plan that fits your goals, circumstances and starting point, combining advice, exercise and progressive strength training with other treatment where appropriate.</p>
+          <p className="text-lg text-gray-700">We explain how each part of your plan can help and support you to take an active role in your recovery. You don’t need to feel confident about exercise before you begin. We’ll help you find a manageable starting point and gradually build from there.</p>
           <p className="mt-5 text-gray-700">Meet <Link to="/about" className="text-sky-700 underline">our physiotherapy team</Link> and learn more about the people who will support you.</p>
         </div>
       </section>
